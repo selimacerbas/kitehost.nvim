@@ -4,6 +4,10 @@ All notable changes to this project; versions follow SemVer, which covers what a
 
 ## [Unreleased]
 
+### Fixed
+
+- Quitting Neovim with no server running no longer prints "kitehost: stopped all instances."
+
 ## [2.0.0] - 2026-10-01
 
 ### Upgrading from live-server.nvim

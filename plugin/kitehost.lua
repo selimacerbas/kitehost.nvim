@@ -111,7 +111,9 @@ end
 vim.api.nvim_create_autocmd("VimLeavePre", {
     group = vim.api.nvim_create_augroup("KiteHostExit", { clear = true }),
     callback = function()
-        KH.stop_all()
+        if next(KH.state.servers) then
+            KH.stop_all()
+        end
     end,
     desc = "kitehost: stop all servers on exit",
 })
